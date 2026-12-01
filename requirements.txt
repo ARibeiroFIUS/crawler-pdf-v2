@@ -3,7 +3,7 @@ PyPDF2==3.0.1
 pandas==2.1.4
 fuzzywuzzy==0.18.0
 openpyxl==3.1.2
-gunicorn==21.2.0
+gunicorn==27.0.1
 python-Levenshtein==0.21.1
 numpy==1.26.2 
 unidecode
